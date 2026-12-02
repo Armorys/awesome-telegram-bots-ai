@@ -106,6 +106,7 @@ For writing and summarization, the all-round chat bots above (e.g. @GPT4Telegram
 | **[@SunoAIbot](https://t.me/SunoAIbot)** | SunoAi: AI music generation — create songs and tracks with vocals from text or your voice | — |
 | **[@teletarotbot](https://t.me/teletarotbot)** | TeleTarot: an AI tarot-reading chatbot that understands your question and interprets the cards | — |
 | **[@SmartAssistantBot](https://t.me/SmartAssistantBot)** | Assistant: a personal assistant that tracks your schedule and sends notifications | — |
+| **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | Velvet: bilingual AI companion, 10 characters, long-term memory, voice replies, photos and 5-second short videos (suggestive but not explicit) | — |
 
 → Want the full productivity toolkit (RSS subscriptions, file conversion, reminders)? See [Office & Productivity](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md#office--productivity) in the master list.
 
