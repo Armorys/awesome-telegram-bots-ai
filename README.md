@@ -106,6 +106,7 @@
 | **[@SunoAIbot](https://t.me/SunoAIbot)** | SunoAi：AI 音乐生成，用文字或语音创作带人声的歌曲与配乐 | — |
 | **[@teletarotbot](https://t.me/teletarotbot)** | TeleTarot：AI 塔罗占卜聊天机器人，能理解问题、选牌解读 | — |
 | **[@SmartAssistantBot](https://t.me/SmartAssistantBot)** | Assistant：个人助理，追踪日程并发送通知提醒 | — |
+| **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | 微光 Velvet：中英双语 AI 陪伴，10 个角色、长期记忆、语音回复、写真与 5 秒短视频（暧昧但不露骨） | — |
 
 → 想要更全的效率工具（RSS 订阅、文件转换、提醒）？主项目总榜的[办公 / 效率工具](https://github.com/Armorys/awesome-telegram-bots-cn#办公--效率工具)分类里有。
 
