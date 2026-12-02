@@ -17,7 +17,7 @@ How bots get listed:
 - **Verified one by one**: every bot's [t.me](https://t.me) profile was opened and checked — it must be an actual bot (with a Start Bot entry), and its operator and feature description must match the profile. Dead bots, missing profiles and name-only entries are not listed
 - **Official vs. third-party is labeled**: we never invent an "official" label (Midjourney, for example, has no official Telegram bot — everything you see is third-party)
 - **Monthly users shown when available**: if a profile displays its monthly active users, we record it as a popularity reference
-- **Last verified: 2026-10-31**
+- **Last verified: 2026-12-02**
 
 Looking for other categories (group management, resource search, downloads, channel tools…)? See the master list: **[Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md)** (web version: https://armorys.github.io/awesome-telegram-bots-cn/en.html).
 
