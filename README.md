@@ -17,7 +17,7 @@
 - **逐一核验**：每个机器人都打开其 [t.me](https://t.me) 主页确认过——是机器人本体（有 Start Bot 入口）、运营方与功能说明与主页一致；已停运、主页不存在、只有名字没有说明的，一律不收
 - **标注来源**：官方机器人与第三方接入分开注明；不存在的「官方」名头绝不乱标（例如 Midjourney 并没有官方 Telegram 机器人，市面上的都是第三方）
 - **附月活参考**：主页显示月活跃用户数的会一并记录，方便判断热度
-- **最近核验日期：2026-12-02**
+- **最近核验日期：2026-12-03**
 
 找其他品类（群管理、资源搜索、下载、频道运营……），请看主项目总榜：**[Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn)**（网页版：https://armorys.github.io/awesome-telegram-bots-cn/ ）。
 
