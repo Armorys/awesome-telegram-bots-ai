@@ -17,7 +17,7 @@ How bots get listed:
 - **Verified one by one**: every bot's [t.me](https://t.me) profile was opened and checked — it must be an actual bot (with a Start Bot entry), and its operator and feature description must match the profile. Dead bots, missing profiles and name-only entries are not listed
 - **Official vs. third-party is labeled**: we never invent an "official" label (Midjourney, for example, has no official Telegram bot — everything you see is third-party)
 - **Monthly users shown when available**: if a profile displays its monthly active users, we record it as a popularity reference
-- **Last verified: 2026-12-08**
+- **Last verified: 2026-12-07**
 
 Looking for other categories (group management, resource search, downloads, channel tools…)? See the master list: **[Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md)** (web version: https://armorys.github.io/awesome-telegram-bots-cn/en.html).
 
@@ -89,7 +89,7 @@ Looking for other categories (group management, resource search, downloads, chan
 | --- | --- | --- |
 | **[@YTranslateBot](https://t.me/YTranslateBot)** | Yandex Translate: translate your messages into any language | ~41K |
 | **[@TgTranslatorBot](https://t.me/TgTranslatorBot)** | Translator: built for groups — automatically translates group chat messages, many languages | ~28K |
-| **[@TransChat_bot](https://t.me/TransChat_bot)** | TransChat: an AI group-chat translator supporting dozens of languages | — |
+| **[@BabelgramBot](https://t.me/BabelgramBot)** | Group-chat auto-translation: real-time translation in groups, plus inline translation in any chat | — |
 | **[@TranslateBot](https://t.me/TranslateBot)** | Google Translate: multilingual text translation | — |
 | **[@AndyRobot](https://t.me/AndyRobot)** | Andy English Bot: practice English conversation, learn words, study grammar | — |
 
@@ -133,7 +133,7 @@ A: Start with @AIImageBot or @stable_diffusion_bot for free generations; try @mi
 A: Most are freemium: a free quota covers light use, while the newest models, HD images and long conversations usually need a subscription or credits. Always try small first.
 
 **Q: How do I add an AI bot to a group?**
-A: Open the group's settings, choose "Add member" and add the bot by username. Translators like @TransChat_bot and @TgTranslatorBot start working after a quick in-group setup; inline bots like @dalle_query_bot can be invoked in any chat by typing @username. Step-by-step: [How to Add a Bot to a Group](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md#how-to-add-a-bot-to-a-group) in the master list.
+A: Open the group's settings, choose "Add member" and add the bot by username. Translators like @BabelgramBot and @TgTranslatorBot start working after a quick in-group setup; inline bots like @dalle_query_bot can be invoked in any chat by typing @username. Step-by-step: [How to Add a Bot to a Group](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md#how-to-add-a-bot-to-a-group) in the master list.
 
 **Q: Can I trust what AI bots tell me?**
 A: Not blindly. AI models hallucinate — they state made-up facts with confidence. Verify anything important against the original source, and prefer web-connected bots like @askplexbot for fact-checking questions.

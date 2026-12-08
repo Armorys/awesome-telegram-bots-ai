@@ -17,7 +17,7 @@
 - **逐一核验**：每个机器人都打开其 [t.me](https://t.me) 主页确认过——是机器人本体（有 Start Bot 入口）、运营方与功能说明与主页一致；已停运、主页不存在、只有名字没有说明的，一律不收
 - **标注来源**：官方机器人与第三方接入分开注明；不存在的「官方」名头绝不乱标（例如 Midjourney 并没有官方 Telegram 机器人，市面上的都是第三方）
 - **附月活参考**：主页显示月活跃用户数的会一并记录，方便判断热度
-- **最近核验日期：2026-12-08**
+- **最近核验日期：2026-12-07**
 
 找其他品类（群管理、资源搜索、下载、频道运营……），请看主项目总榜：**[Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn)**（网页版：https://armorys.github.io/awesome-telegram-bots-cn/ ）。
 
@@ -89,7 +89,7 @@
 | --- | --- | --- |
 | **[@YTranslateBot](https://t.me/YTranslateBot)** | Yandex Translate：多语言翻译，把消息译成任何语言 | 约 4.1 万 |
 | **[@TgTranslatorBot](https://t.me/TgTranslatorBot)** | Translator：群组专用，自动翻译群聊消息，支持多语言 | 约 2.8 万 |
-| **[@TransChat_bot](https://t.me/TransChat_bot)** | TransChat：基于 AI 的群聊翻译机器人，支持数十种语言互译 | — |
+| **[@BabelgramBot](https://t.me/BabelgramBot)** | 群聊自动翻译，支持群组实时互译与内联翻译 | — |
 | **[@TranslateBot](https://t.me/TranslateBot)** | Google Translate：多语言文本翻译 | — |
 | **[@AndyRobot](https://t.me/AndyRobot)** | Andy English Bot：英语陪练机器人，聊天练口语、学单词、练语法 | — |
 
@@ -133,7 +133,7 @@ A：先试 @AIImageBot、@stable_diffusion_bot 免费起步；想体验 Midjourn
 A：大多数是免费 + 付费混合：日常轻度使用免费额度通常够用，最新模型、高清出图、长对话一般要订阅或购买额度。建议先小额试用再决定。
 
 **Q：怎么把 AI 机器人加到群组？**
-A：在群组设置里「添加成员」，搜索机器人用户名添加即可；翻译类的 @TransChat_bot、@TgTranslatorBot 添加后按提示授权即可自动翻译；@dalle_query_bot 这类支持 inline 模式，在任意对话输入 @用户名 就能调用。详细步骤见主项目的[如何把机器人加到群组](https://github.com/Armorys/awesome-telegram-bots-cn#如何把机器人加到群组)。
+A：在群组设置里「添加成员」，搜索机器人用户名添加即可；翻译类的 @BabelgramBot、@TgTranslatorBot 添加后按提示授权即可自动翻译；@dalle_query_bot 这类支持 inline 模式，在任意对话输入 @用户名 就能调用。详细步骤见主项目的[如何把机器人加到群组](https://github.com/Armorys/awesome-telegram-bots-cn#如何把机器人加到群组)。
 
 **Q：AI 机器人回答的内容准确吗？**
 A：不一定。AI 会一本正经地编造（幻觉），重要信息务必核对原始来源；需要查证的问答，优先选 @askplexbot 这类联网检索型机器人。
