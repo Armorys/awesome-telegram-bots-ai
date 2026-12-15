@@ -78,6 +78,7 @@
 | **[@dalle_query_bot](https://t.me/dalle_query_bot)** | Dalle 3 on Telegram：用 DALL·E 3 在任何对话里直接生成图片 | — |
 | **[@stable_diffusion_bot](https://t.me/stable_diffusion_bot)** | Free image creator：基于 Stable Diffusion 生成、编辑图片，还能帮你打磨提示词 | — |
 | **[@NanoBanana_kolersky_bot](https://t.me/NanoBanana_kolersky_bot)** | Nano Banana 2.1（Kolersky）：文字生图与图片处理（第三方） | — |
+| **[@mono_me_bot](https://t.me/mono_me_bot)** | Lora Pro：用自己的照片套用风格模板，或将静态图片生成短视频 | — |
 
 → 画好的图想配上视频、音乐一起发？主项目总榜的[下载 / 媒体处理](https://github.com/Armorys/awesome-telegram-bots-cn#下载--媒体处理)与[频道运营 / 推送](https://github.com/Armorys/awesome-telegram-bots-cn#频道运营--推送)有更多工具。
 
