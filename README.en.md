@@ -78,6 +78,7 @@ Looking for other categories (group management, resource search, downloads, chan
 | **[@dalle_query_bot](https://t.me/dalle_query_bot)** | Dalle 3 on Telegram: generate images with DALL·E 3 inside any conversation | — |
 | **[@stable_diffusion_bot](https://t.me/stable_diffusion_bot)** | Free image creator: generate and edit images with Stable Diffusion, plus prompt help | — |
 | **[@NanoBanana_kolersky_bot](https://t.me/NanoBanana_kolersky_bot)** | Nano Banana 2.1 (Kolersky): text-to-image and image processing (third-party) | — |
+| **[@mono_me_bot](https://t.me/mono_me_bot)** | Lora Pro: apply a style template to your own photo or turn a still image into a short video | — |
 
 → Pair your images with video and publishing tools from the master list: [Downloads & Media](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md#downloads--media) and [Channel Operations & Publishing](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md#channel-operations--publishing).
 
