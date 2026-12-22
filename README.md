@@ -108,6 +108,7 @@
 | **[@teletarotbot](https://t.me/teletarotbot)** | TeleTarot：AI 塔罗占卜聊天机器人，能理解问题、选牌解读 | — |
 | **[@SmartAssistantBot](https://t.me/SmartAssistantBot)** | Assistant：个人助理，追踪日程并发送通知提醒 | — |
 | **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | 微光 Velvet：中英双语 AI 陪伴，10 个角色、长期记忆、语音回复、写真与 5 秒短视频（暧昧但不露骨） | — |
+| **[@gorizont_ai_bot](https://t.me/gorizont_ai_bot)** | Gorizont AI：不是聊天机器人，而是 API 网关的发钥与充值机器人——点几下拿到 OpenAI 兼容的 `sk-` 密钥，按 token 计费，加密货币充值，提供 10 个开源权重模型（其中 8 个去审查版） | — |
 
 → 想要更全的效率工具（RSS 订阅、文件转换、提醒）？主项目总榜的[办公 / 效率工具](https://github.com/Armorys/awesome-telegram-bots-cn#办公--效率工具)分类里有。
 
