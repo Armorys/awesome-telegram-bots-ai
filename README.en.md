@@ -108,6 +108,7 @@ For writing and summarization, the all-round chat bots above (e.g. @GPT4Telegram
 | **[@teletarotbot](https://t.me/teletarotbot)** | TeleTarot: an AI tarot-reading chatbot that understands your question and interprets the cards | — |
 | **[@SmartAssistantBot](https://t.me/SmartAssistantBot)** | Assistant: a personal assistant that tracks your schedule and sends notifications | — |
 | **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | Velvet: bilingual AI companion, 10 characters, long-term memory, voice replies, photos and 5-second short videos (suggestive but not explicit) | — |
+| **[@gorizont_ai_bot](https://t.me/gorizont_ai_bot)** | Gorizont AI: not a chatbot but the key-issuing and top-up bot for an OpenAI-compatible gateway — 10 open-weight model ids (8 abliterated builds), per-token prepaid billing, crypto top-ups, base URL `https://gorizont-ai.duckdns.org/v1` | — |
 
 → Want the full productivity toolkit (RSS subscriptions, file conversion, reminders)? See [Office & Productivity](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md#office--productivity) in the master list.
 
