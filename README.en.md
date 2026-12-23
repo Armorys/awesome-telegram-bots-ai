@@ -1,6 +1,6 @@
 # 🤖 Awesome Telegram AI Bots
 
-> 🌐 [中文版](./README.md) ｜ This project is the **AI-focused companion list** to [Awesome Telegram Bots CN — the 110-bot master list](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md): the master list covers every category; this one goes deep on AI.
+> 🌐 [中文版](./README.md) ｜ This project is the **AI-focused companion list** to [Awesome Telegram Bots CN — the 111-bot master list](https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md): the master list covers every category; this one goes deep on AI.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -166,7 +166,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md). Before submitting, open the bot'
 
 ## About the Master List
 
-This project focuses on a single category: AI. For the full, verified collection of **110 Telegram bots** across 11 categories (official tools, group management, resource search, downloads, productivity, channel operations, check-ins, games and more), visit the master project:
+This project focuses on a single category: AI. For the full, verified collection of **111 Telegram bots** across 11 categories (official tools, group management, resource search, downloads, productivity, channel operations, check-ins, games and more), visit the master project:
 
 - Master list on GitHub: https://github.com/Armorys/awesome-telegram-bots-cn/blob/main/README.en.md
 - Master list web version: https://armorys.github.io/awesome-telegram-bots-cn/en.html
