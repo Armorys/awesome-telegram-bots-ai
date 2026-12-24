@@ -108,6 +108,7 @@
 | **[@teletarotbot](https://t.me/teletarotbot)** | TeleTarot：AI 塔罗占卜聊天机器人，能理解问题、选牌解读 | — |
 | **[@SmartAssistantBot](https://t.me/SmartAssistantBot)** | Assistant：个人助理，追踪日程并发送通知提醒 | — |
 | **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | 微光 Velvet：中英双语 AI 陪伴，10 个角色、长期记忆、语音回复、写真与 5 秒短视频（暧昧但不露骨） | — |
+| **[@ChatXrayBot](https://t.me/ChatXrayBot)** | Chat X-Ray 聊天透视：导入 WhatsApp / Telegram 聊天记录（纯文本），分析毒性指数、操控迹象、回复统计、谁更常自相矛盾，并生成图表；33 种语言，订阅作者频道后可完整使用 | — |
 
 → 想要更全的效率工具（RSS 订阅、文件转换、提醒）？主项目总榜的[办公 / 效率工具](https://github.com/Armorys/awesome-telegram-bots-cn#办公--效率工具)分类里有。
 
