@@ -1,6 +1,6 @@
 # 🤖 Awesome Telegram AI Bots（中文精选）
 
-> 🌐 [English](./README.en.md) ｜ 本项目是 [Awesome Telegram Bots CN（112 个机器人总榜）](https://github.com/Armorys/awesome-telegram-bots-cn) 的 **AI 专题子项目**：总榜管全品类，这里专攻 AI。
+> 🌐 [English](./README.en.md) ｜ 本项目是 [Awesome Telegram Bots CN（111 个机器人总榜）](https://github.com/Armorys/awesome-telegram-bots-cn) 的 **AI 专题子项目**：总榜管全品类，这里专攻 AI。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -166,7 +166,7 @@ A：不一定。AI 会一本正经地编造（幻觉），重要信息务必核�
 
 ## 关于总榜
 
-本项目只聚焦 AI 一个品类。想一次看全 **112 个已核验的 Telegram 机器人**（官方工具、群管理、资源搜索、下载、效率、频道运营、签到抽奖、娱乐等 11 个分类），请移步主项目：
+本项目只聚焦 AI 一个品类。想一次看全 **111 个已核验的 Telegram 机器人**（官方工具、群管理、资源搜索、下载、效率、频道运营、签到抽奖、娱乐等 11 个分类），请移步主项目：
 
 - 总榜 GitHub：https://github.com/Armorys/awesome-telegram-bots-cn
 - 总榜网页版：https://armorys.github.io/awesome-telegram-bots-cn/
